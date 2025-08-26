@@ -52,13 +52,13 @@
    - **Inputs:**
      - `richMenuId` (string): The ID of the rich menu to delete.
 9. **set_rich_menu_default**
-    - Set a rich menu as the default rich menu.
-    - **Inputs:**
-      - `richMenuId` (string): The ID of the rich menu to set as default.
+   - Set a rich menu as the default rich menu.
+   - **Inputs:**
+     - `richMenuId` (string): The ID of the rich menu to set as default.
 10. **cancel_rich_menu_default**
-    - Cancel the default rich menu.
-    - **Inputs:**
-      - None
+   - Cancel the default rich menu.
+   - **Inputs:**
+     - None
 
 ## Installation (Using npx)
 
